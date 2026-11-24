@@ -1,5 +1,5 @@
 import React from 'react';
-import { Globe, ShieldCheck, Server, LayoutGrid, Compass, Car, Gamepad2, Flag } from 'lucide-react';
+import { Globe, ShieldCheck, Server, LayoutGrid, Compass, Car, Gamepad2, Flag, Radar } from 'lucide-react';
 
 export const ArchitectureVisual: React.FC = () => {
   return (
@@ -53,8 +53,8 @@ export const ArchitectureVisual: React.FC = () => {
           {/* Tronco vertical central */}
           <div className="w-px h-3 bg-slate-700" />
 
-          {/* Distribuidor ramificado de 5 columnas alineado al 100% con los servicios */}
-          <div className="w-full grid grid-cols-5 gap-1">
+          {/* Distribuidor ramificado de 6 columnas alineado al 100% con los servicios */}
+          <div className="w-full grid grid-cols-6 gap-1">
             {/* Columna 1: Hub */}
             <div className="relative h-4 flex justify-center">
               <div className="absolute top-0 left-1/2 -right-1 h-px bg-slate-700" />
@@ -67,19 +67,25 @@ export const ArchitectureVisual: React.FC = () => {
               <div className="w-px h-full bg-slate-700" />
             </div>
 
-            {/* Columna 3: Coche */}
+            {/* Columna 3: OSINT */}
             <div className="relative h-4 flex justify-center">
               <div className="absolute top-0 -left-1 -right-1 h-px bg-slate-700" />
               <div className="w-px h-full bg-slate-700" />
             </div>
 
-            {/* Columna 4: Games */}
+            {/* Columna 4: Coche */}
             <div className="relative h-4 flex justify-center">
               <div className="absolute top-0 -left-1 -right-1 h-px bg-slate-700" />
               <div className="w-px h-full bg-slate-700" />
             </div>
 
-            {/* Columna 5: Flags */}
+            {/* Columna 5: Games */}
+            <div className="relative h-4 flex justify-center">
+              <div className="absolute top-0 -left-1 -right-1 h-px bg-slate-700" />
+              <div className="w-px h-full bg-slate-700" />
+            </div>
+
+            {/* Columna 6: Flags */}
             <div className="relative h-4 flex justify-center">
               <div className="absolute top-0 -left-1 right-1/2 h-px bg-slate-700" />
               <div className="w-px h-full bg-slate-700" />
@@ -87,7 +93,7 @@ export const ArchitectureVisual: React.FC = () => {
           </div>
 
           {/* Nodos de servicios Docker */}
-          <div className="w-full grid grid-cols-5 gap-1">
+          <div className="w-full grid grid-cols-6 gap-1">
             <div className="flex flex-col items-center justify-center p-1.5 rounded-xl bg-slate-950/80 border border-emerald-500/25 text-center">
               <LayoutGrid className="w-3.5 h-3.5 text-emerald-400 mb-0.5" />
               <span className="text-[10px] font-bold text-white">Hub</span>
@@ -98,6 +104,12 @@ export const ArchitectureVisual: React.FC = () => {
               <Compass className="w-3.5 h-3.5 text-teal-400 mb-0.5" />
               <span className="text-[10px] font-bold text-white">Atlas</span>
               <span className="text-[8px] font-mono text-slate-400">Gestión</span>
+            </div>
+
+            <div className="flex flex-col items-center justify-center p-1.5 rounded-xl bg-slate-950/80 border border-slate-800 text-center">
+              <Radar className="w-3.5 h-3.5 text-emerald-400 mb-0.5" />
+              <span className="text-[10px] font-bold text-white">OSINT</span>
+              <span className="text-[8px] font-mono text-slate-400">Intel</span>
             </div>
 
             <div className="flex flex-col items-center justify-center p-1.5 rounded-xl bg-slate-950/80 border border-slate-800 text-center">
