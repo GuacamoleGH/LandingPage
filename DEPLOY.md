@@ -10,7 +10,6 @@ Landing page y dashboard público para el homelab y proyectos personales de **Gu
 - **Acceso Directo a Servicios**:
   - **Hub**: Portal principal y herramientas personales (`https://hub.guacamolegh.es`).
   - **Atlas**: Aplicación y mapas de proyectos (`https://atlas.guacamolegh.es`).
-  - **OSINT**: Portal de inteligencia de fuentes abiertas (`https://osint.guacamolegh.es`).
   - **Coche**: Gestión de mantenimiento, revisiones y telemetría (`https://coche.guacamolegh.es`).
   - **Games**: Catálogo web de juegos arcade para navegador (`https://games.guacamolegh.es`).
   - **Flags**: Quiz interactivo de banderas del mundo (`https://flags.guacamolegh.es`).

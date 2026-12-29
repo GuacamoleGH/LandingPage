@@ -42,16 +42,6 @@ export const siteConfig: SiteConfig = {
       isExternal: true,
     },
     {
-      id: 'osint',
-      name: 'OSINT Hub',
-      description: 'Portal curado de inteligencia de fuentes abiertas, herramientas de investigación y ciberinteligencia.',
-      url: import.meta.env.VITE_OSINT_URL || 'https://osint.guacamolegh.es',
-      icon: 'Radar',
-      category: 'tool',
-      accentColor: 'emerald',
-      isExternal: true,
-    },
-    {
       id: 'coche',
       name: 'Coche',
       description: 'Control de mantenimiento, telemetría, consumos y estado del vehículo.',
@@ -98,16 +88,6 @@ export const siteConfig: SiteConfig = {
    * Proyectos personales y repositorios destacados en GitHub
    */
   projects: [
-    {
-      id: 'osint-hub',
-      title: 'OSINT Hub',
-      description: 'Portal y catálogo curado de inteligencia de fuentes abiertas (OSINT) y ciberinteligencia con Next.js y Zod.',
-      tags: ['Next.js', 'TypeScript', 'Tailwind', 'Docker'],
-      githubUrl: 'https://github.com/GuacamoleGH/OSINT',
-      liveUrl: 'https://osint.guacamolegh.es',
-      icon: 'Radar',
-      featured: true,
-    },
     {
       id: 'tachyon',
       title: 'Tachyon',

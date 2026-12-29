@@ -29,7 +29,6 @@ import {
   Headphones,
   Zap,
   Gauge,
-  Radar,
 } from 'lucide-react';
 
 const iconMap: Record<string, React.FC<LucideProps>> = {
@@ -61,7 +60,6 @@ const iconMap: Record<string, React.FC<LucideProps>> = {
   Headphones,
   Zap,
   Gauge,
-  Radar,
 };
 
 interface DynamicIconProps extends LucideProps {
