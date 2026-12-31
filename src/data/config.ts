@@ -135,6 +135,15 @@ export const siteConfig: SiteConfig = {
       featured: true,
     },
     {
+      id: 'family-tree-generator',
+      title: 'Family Tree Generator',
+      description: 'Generador interactivo de árboles genealógicos desarrollado en TypeScript.',
+      tags: ['TypeScript'],
+      githubUrl: 'https://github.com/GuacamoleGH/Family-Tree-Generator',
+      icon: 'GitFork',
+      featured: true,
+    },
+    {
       id: 'games-app',
       title: 'GuacamoleGH Games',
       description: 'Catálogo web de 9 juegos arcade clásicos (Snake, Pong, Tetris, Breakout, Tres en raya, Space Invaders, Pac-Man, Asteroids, Blackjack) con TypeScript, Vite y Web Audio API.',
