@@ -1,23 +1,25 @@
-import { Header } from './components/Header';
-import { Hero } from './components/Hero';
-import { ServicesSection } from './components/ServicesSection';
-import { InfraSection } from './components/InfraSection';
-import { ProjectsSection } from './components/ProjectsSection';
-import { Footer } from './components/Footer';
+import { Header } from './components/Header'
+import { GithubIcon } from './components/GithubIcon'
+import { ProjectsSection } from './components/ProjectsSection'
+import { github } from './data/config'
 
-export function App() {
+const year = new Date().getFullYear()
+
+export default function App() {
   return (
-    <div className="min-h-screen bg-[#090d14] text-slate-100 flex flex-col selection:bg-emerald-500/25 selection:text-emerald-200">
+    <>
       <Header />
-      <main className="flex-1">
-        <Hero />
-        <ServicesSection />
-        <InfraSection />
+      <main className="container">
+        <div className="intro">
+          <h1>Soy <span>Jose.</span></h1>
+          <p>Hago apps para coches, juegos y mi propio servidor.</p>
+        </div>
         <ProjectsSection />
       </main>
-      <Footer />
-    </div>
-  );
+      <footer>
+        © {year} GuacamoleGH
+        <a href={github}><GithubIcon /> GitHub</a>
+      </footer>
+    </>
+  )
 }
-
-export default App;

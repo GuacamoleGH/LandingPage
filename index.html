@@ -1,15 +1,25 @@
 <!doctype html>
-<html lang="es" class="dark">
+<html lang="es" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/guacamoleghlogo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090d14" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="description" content="GuacamoleGH - Personal services, homelab dashboard & GitHub projects" />
-    <title>GuacamoleGH • Personal Services & Homelab Dashboard</title>
+    <title>GuacamoleGH · Proyectos de Jose</title>
+    <meta name="description" content="Soy Jose. Hago apps para coches, juegos y mi propio servidor. Aquí puedes ver Tachyon, Tachyon Studio y mis otros proyectos." />
+    <meta property="og:title" content="GuacamoleGH · Proyectos de Jose" />
+    <meta property="og:description" content="Apps para coches, juegos y mi propio servidor." />
+    <meta property="og:url" content="https://guacamolegh.es/" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="/logos/guacamolegh.png" />
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      try {
+        if (localStorage.getItem('guacamole_landing_theme') === 'light') {
+          document.documentElement.dataset.theme = 'light'
+        }
+      } catch { /* Se mantiene el tema oscuro si no hay almacenamiento local. */ }
+    </script>
   </head>
-  <body class="bg-[#090d14] text-slate-100 antialiased">
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

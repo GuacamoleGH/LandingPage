@@ -1,8 +1,3 @@
-# ==============================================================================
-# GuacamoleGH Landing Portal - Production Dockerfile
-# ==============================================================================
-# Multi-stage build: Compiles React + Vite + Tailwind and serves via Nginx Alpine
-
 # Stage 1: Build stage
 FROM node:22-alpine AS builder
 
