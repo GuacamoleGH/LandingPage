@@ -9,12 +9,14 @@ export default function App() {
   return (
     <>
       <Header />
-      <main className="container">
-        <div className="intro">
-          <h1>Soy <span>Jose.</span></h1>
-          <p>Hago apps para coches, juegos y mi propio servidor.</p>
+      <main>
+        <div className="container">
+          <div className="intro">
+            <h1>Soy Jose.</h1>
+            <p>Hago apps para coches, juegos y mi propio servidor.</p>
+          </div>
+          <ProjectsSection />
         </div>
-        <ProjectsSection />
       </main>
       <footer>
         © {year} GuacamoleGH

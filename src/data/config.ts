@@ -4,7 +4,7 @@ export const tachyon = [
   {
     name: 'Tachyon',
     repo: 'Tachyon',
-    description: 'Con el móvil Android grabo el recorrido y registro la velocidad y las revoluciones del motor.',
+    description: 'Con el móvil Android grabo el recorrido en vídeo y registro la velocidad y las revoluciones del motor.',
   },
   {
     name: 'Tachyon Studio',
@@ -13,7 +13,12 @@ export const tachyon = [
   },
 ]
 
-export const studioScreens = [
+export const tachyonScreens = [
+  {
+    image: 'tachyon',
+    caption: 'Tachyon en Android',
+    alt: 'Panel de Tachyon en Android antes de iniciar la telemetría, sin señal GPS ni conexión OBD-II.',
+  },
   {
     image: 'editor',
     caption: 'Editor de Tachyon Studio',
@@ -31,6 +36,7 @@ export const projects = [
     name: 'GuacamoleGH Flags',
     repo: 'Flags',
     logo: 'flags',
+    curve: 'Curva Flags',
     description: 'Adivina el país por su bandera. Elige un continente o juega con todas las banderas.',
     alt: 'Partida de Flags con las banderas del mundo y el campo para escribir el país.',
   },
@@ -38,6 +44,7 @@ export const projects = [
     name: 'GuacamoleGH Games',
     repo: 'Games',
     logo: 'games',
+    curve: 'Curva Games',
     description: 'Juega a Snake, Pong, Breakout y otros clásicos de arcade en el navegador.',
     alt: 'Partida de Breakout en GuacamoleGH Games.',
   },
@@ -45,18 +52,19 @@ export const projects = [
     name: 'Family Tree Generator',
     repo: 'Family-Tree-Generator',
     logo: 'family-tree',
+    curve: 'Curva Raíces',
     description: 'Crea tu árbol genealógico y descubre qué parentesco tienes con cada persona.',
     alt: 'Árbol de ejemplo de Raíces con tres generaciones de una familia ficticia.',
   },
+]
+
+export const moreProjects = [
   {
     name: 'HyperX Battery Tray',
     repo: 'HyperX-Battery-Tray',
     logo: 'hyperx',
     description: 'Consulta la batería de los auriculares HyperX Cloud III S Wireless en la barra de tareas de Windows.',
   },
-]
-
-export const moreProjects = [
   {
     name: 'Stream Deck Battery Plugin',
     repo: 'Stream-Deck-Battery-Plugin',
